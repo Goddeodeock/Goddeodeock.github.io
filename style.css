@@ -15,3 +15,5 @@ nav{width:100%;display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0
 
 /* More breathing room between questions and editorial sections */
 #quiz>label{margin-top:30px}#detailbody h3{margin-top:33px}
+
+#quiz>label{font-weight:700}
