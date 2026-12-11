@@ -29,3 +29,6 @@ nav{width:100%;display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0
 #quiz>label:nth-of-type(-n+3){margin-top:36.48px}
 
 #recommendations .result-reason{padding:9px 12px}#recommendations .result-reason h4{margin-bottom:3px}
+
+/* Compact editorial read button, retaining a 44px touch target */
+.editorial-book .book-copy button[data-book]{position:relative;min-height:36px;padding:5px 8px;line-height:1.4;width:fit-content}.editorial-book .book-copy button[data-book]::after{content:'';position:absolute;inset:-4px 0}
