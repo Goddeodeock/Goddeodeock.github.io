@@ -22,3 +22,6 @@ nav{width:100%;display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0
 #about .panel>p:not(:last-child){margin-bottom:24px}#about .panel>h3{margin-top:30px;margin-bottom:12px}#quiz>label{margin-top:38px}
 
 #results #profile{font-size:14px;color:var(--muted);line-height:1.65;margin-bottom:24px}#recommendations .compass-result{padding:24px 0 32px;margin:0;border-top:1px solid var(--line)}#recommendations .result-author{margin:4px 0 16px}#recommendations .result-desc{font-size:15px;line-height:1.8;margin:0 0 14px}#recommendations .result-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}#recommendations .result-chips span{font-size:12px;padding:3px 8px;background:#e8e7dc;color:#59664e;border-radius:3px}#recommendations .result-reason{background:#e9e9df;padding:14px 16px;border-radius:3px}#recommendations .result-reason h4{font-size:14px;margin:0 0 5px}#recommendations .result-reason p{font-size:14px;line-height:1.7;margin:0;color:#59664e}#recommendations .result-count{font-size:12px;margin-top:14px}
+
+/* Compass spacing refinement */
+#quiz>label:not(:first-of-type){display:block;margin-top:57px}#recommendations .compass-result{padding-top:18px;padding-bottom:24px}#recommendations .result-author{margin-bottom:10px}
