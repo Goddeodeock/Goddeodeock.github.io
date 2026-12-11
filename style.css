@@ -17,3 +17,6 @@ nav{width:100%;display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0
 #quiz>label{margin-top:30px}#detailbody h3{margin-top:33px}
 
 #quiz>label{font-weight:700}
+
+/* Airier About paragraphs and survey questions */
+#about .panel>p:not(:last-child){margin-bottom:24px}#about .panel>h3{margin-top:30px;margin-bottom:12px}#quiz>label{margin-top:38px}
