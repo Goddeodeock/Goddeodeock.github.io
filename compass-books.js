@@ -15260,7 +15260,40 @@ const compassCatalog=[
       "잔잔한",
       "따뜻한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "여운"
+        ],
+        "secondary": [
+          "인물",
+          "감정"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "우아한 밤과 고양이들",
@@ -15276,7 +15309,43 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "구조",
+          "독창성"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "실험소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "우연의 신",
@@ -15292,7 +15361,42 @@ const compassCatalog=[
       "사색적인",
       "기묘한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "구조",
+          "독창성"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "실험소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "이슬라",
@@ -15308,7 +15412,43 @@ const compassCatalog=[
       "기묘한",
       "아름다운"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성"
+        ],
+        "secondary": [
+          "문장",
+          "철학"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "판타지"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "알지 못하는 모든 신들에게",
@@ -15324,7 +15464,42 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "인물"
+        ],
+        "secondary": [
+          "사회",
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "유령",
@@ -15340,7 +15515,41 @@ const compassCatalog=[
       "쓸쓸한",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "목양면 방화 사건 전말기",
@@ -15356,7 +15565,42 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "미스터리와 범죄"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조",
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "구조",
+          "사회",
+          "독창성"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "추리·미스터리"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "캐비닛",
@@ -15372,7 +15616,44 @@ const compassCatalog=[
       "기묘한",
       "유쾌한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술",
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "사회"
+        ],
+        "secondary": [
+          "철학"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학",
+          "판타지"
+        ],
+        "secondary": [
+          "실험소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "설계자들",
@@ -15388,7 +15669,44 @@ const compassCatalog=[
       "긴장감 있는",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "미스터리와 범죄",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "몰입"
+        ],
+        "secondary": [
+          "인물",
+          "철학"
+        ]
+      },
+      "genre": {
+        "core": [
+          "스릴러·범죄"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "살인자의 기억법",
@@ -15404,7 +15722,43 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "미스터리와 범죄",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "구조"
+        ],
+        "secondary": [
+          "독창성"
+        ]
+      },
+      "genre": {
+        "core": [
+          "스릴러·범죄"
+        ],
+        "secondary": [
+          "추리·미스터리"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "검은 꽃",
@@ -15420,7 +15774,44 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "자아 탐색과 성장",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "문화",
+          "사회"
+        ],
+        "secondary": [
+          "몰입"
+        ]
+      },
+      "genre": {
+        "core": [
+          "역사소설"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "빛의 제국",
@@ -15436,7 +15827,42 @@ const compassCatalog=[
       "긴장감 있는",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "역사와 시대의 변화"
+        ],
+        "secondary": [
+          "가족과 세대",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "인물"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학",
+          "스릴러·범죄"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "오직 두 사람",
@@ -15452,7 +15878,42 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "가족과 세대",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "사랑과 이별",
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": [
+          "감정"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "달려라 아비",
@@ -15468,7 +15929,43 @@ const compassCatalog=[
       "유쾌한",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "가족과 세대",
+          "평범한 일상과 인간관계"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": [
+          "비유와 상징이 풍부한 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "독창성"
+        ],
+        "secondary": [
+          "여운",
+          "감정"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "침이 고인다",
@@ -15484,7 +15981,40 @@ const compassCatalog=[
       "잔잔한",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "이중 하나는 거짓말",
@@ -15500,7 +16030,42 @@ const compassCatalog=[
       "쓸쓸한",
       "따뜻한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "가족과 세대",
+          "자아 탐색과 성장"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "감정"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학",
+          "성장소설"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "흰",
@@ -15516,7 +16081,44 @@ const compassCatalog=[
       "아름다운",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "여운"
+        ],
+        "secondary": [
+          "철학"
+        ]
+      },
+      "genre": {
+        "core": [
+          "실험소설"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "작별하지 않는다",
@@ -15532,7 +16134,44 @@ const compassCatalog=[
       "묵직한",
       "아름다운"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "가족과 세대",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "여운",
+          "감정"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학",
+          "역사소설"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "희랍어 시간",
@@ -15548,7 +16187,44 @@ const compassCatalog=[
       "잔잔한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "사랑과 이별"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "철학",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "검은 사슴",
@@ -15564,7 +16240,41 @@ const compassCatalog=[
       "묵직한",
       "기묘한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망",
+          "미스터리와 범죄"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "인물"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "카스테라",
@@ -15580,7 +16290,44 @@ const compassCatalog=[
       "기묘한",
       "유쾌한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술",
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": [
+          "비유와 상징이 풍부한 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "사회"
+        ],
+        "secondary": [
+          "문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학",
+          "실험소설"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "삼미 슈퍼스타즈의 마지막 팬클럽",
@@ -15596,7 +16343,45 @@ const compassCatalog=[
       "유쾌한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "자아 탐색과 성장"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "역사와 시대의 변화"
+        ]
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": [
+          "철학적 질문을 던지는 서술"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "철학"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "성장소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "죽은 왕녀를 위한 파반느",
@@ -15612,7 +16397,40 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사랑과 이별",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "감정"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "네가 누구든 얼마나 외롭든",
@@ -15628,7 +16446,45 @@ const compassCatalog=[
       "사색적인",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "구조",
+          "철학"
+        ],
+        "secondary": [
+          "인물",
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "실험소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "파도가 바다의 일이라면",
@@ -15644,7 +16500,43 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "가족과 세대",
+          "자아 탐색과 성장"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실",
+          "역사와 시대의 변화"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": [
+          "구조"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "일곱 해의 마지막",
@@ -15660,7 +16552,43 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "사회"
+        ],
+        "secondary": [
+          "철학",
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "역사소설"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "이토록 평범한 미래",
@@ -15676,7 +16604,43 @@ const compassCatalog=[
       "사색적인",
       "따뜻한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "낯선 세계와 비현실적 경험"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술",
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "여운"
+        ],
+        "secondary": [
+          "독창성"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "실험소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "방금 떠나온 세계",
@@ -15692,7 +16656,41 @@ const compassCatalog=[
       "기묘한",
       "따뜻한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "철학"
+        ],
+        "secondary": [
+          "사회",
+          "감정"
+        ]
+      },
+      "genre": {
+        "core": [
+          "SF"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "파견자들",
@@ -15708,7 +16706,42 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "철학"
+        ],
+        "secondary": [
+          "몰입"
+        ]
+      },
+      "genre": {
+        "core": [
+          "SF"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "어떤 물질의 사랑",
@@ -15724,7 +16757,41 @@ const compassCatalog=[
       "따뜻한",
       "기묘한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사랑과 이별",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [],
+        "secondary": [
+          "철학적 질문을 던지는 서술"
+        ]
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "감정"
+        ],
+        "secondary": [
+          "철학"
+        ]
+      },
+      "genre": {
+        "core": [
+          "SF"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "나인",
@@ -15740,7 +16807,36 @@ const compassCatalog=[
       "기묘한",
       "따뜻한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "독창성"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "SF",
+          "성장소설"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "밤에 찾아오는 구원자",
@@ -15756,7 +16852,36 @@ const compassCatalog=[
       "기묘한",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "인간의 심리와 욕망"
+        ]
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "호러·괴기",
+          "판타지"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "버드 스트라이크",
@@ -15772,7 +16897,42 @@ const compassCatalog=[
       "기묘한",
       "아름다운"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "독창성"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "판타지"
+        ],
+        "secondary": [
+          "성장소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "네 이웃의 식탁",
@@ -15788,7 +16948,38 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "가족과 세대"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "단 하나의 문장",
@@ -15804,7 +16995,41 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "실험소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "82년생 김지영",
