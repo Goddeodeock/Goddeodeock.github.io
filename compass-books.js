@@ -13756,7 +13756,44 @@ const compassCatalog=[
       "묵직한"
     ],
     "len": "medium",
-    "desc": "죽음과 생명의 경계에서 특별한 선택을 마주하는 여성들의 이야기가 이어진다. 운명과 책임에 대한 질문을 던진다."
+    "desc": "죽음과 생명의 경계에서 특별한 선택을 마주하는 여성들의 이야기가 이어진다. 운명과 책임에 대한 질문을 던진다.",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "비유와 상징이 풍부한 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "여운"
+        ],
+        "secondary": [
+          "독창성"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "판타지"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "경애의 마음",
@@ -13772,7 +13809,43 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "직장에서 만난 두 사람이 각자의 상처와 과거를 안고 살아간다. 일상의 노동과 관계 속에서 위로의 가능성을 탐색한다."
+    "desc": "직장에서 만난 두 사람이 각자의 상처와 과거를 안고 살아간다. 일상의 노동과 관계 속에서 위로의 가능성을 탐색한다.",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "감정"
+        ],
+        "secondary": [
+          "사회",
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "너무 한낮의 연애",
@@ -13788,7 +13861,41 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "지나간 관계와 일상의 어긋남을 포착하는 단편집이다. 사소한 기억과 대화가 오래 남는 문체가 특징이다."
+    "desc": "지나간 관계와 일상의 어긋남을 포착하는 단편집이다. 사소한 기억과 대화가 오래 남는 문체가 특징이다.",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "사랑과 이별"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "복자에게",
@@ -13804,7 +13911,40 @@ const compassCatalog=[
       "묵직한"
     ],
     "len": "medium",
-    "desc": "제주에서 만난 친구와 다시 연결되는 인물의 삶을 따라간다. 우정과 노동, 법과 정의에 관한 질문이 겹쳐진다."
+    "desc": "제주에서 만난 친구와 다시 연결되는 인물의 삶을 따라간다. 우정과 노동, 법과 정의에 관한 질문이 겹쳐진다.",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": []
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "대온실 수리 보고서",
@@ -13820,7 +13960,41 @@ const compassCatalog=[
       "사색적인"
     ],
     "len": "long",
-    "desc": "창경궁 대온실의 수리와 관련된 일을 계기로 개인의 기억과 장소의 역사가 교차한다. 공간에 축적된 시간과 관계를 세밀하게 살핀다."
+    "desc": "창경궁 대온실의 수리와 관련된 일을 계기로 개인의 기억과 장소의 역사가 교차한다. 공간에 축적된 시간과 관계를 세밀하게 살핀다.",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "평범한 일상과 인간관계"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "일의 기쁨과 슬픔",
@@ -13836,7 +14010,38 @@ const compassCatalog=[
       "유쾌한"
     ],
     "len": "medium",
-    "desc": "직장과 돈, 인간관계에서 벌어지는 현실적인 사건을 담은 단편집이다. 익숙한 생활의 부조리를 재치 있는 문장으로 포착한다."
+    "desc": "직장과 돈, 인간관계에서 벌어지는 현실적인 사건을 담은 단편집이다. 익숙한 생활의 부조리를 재치 있는 문장으로 포착한다.",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "평범한 일상과 인간관계"
+        ],
+        "secondary": []
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술",
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "사회"
+        ],
+        "secondary": [
+          "몰입"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "달까지 가자",
@@ -13853,7 +14058,41 @@ const compassCatalog=[
       "긴장감 있는"
     ],
     "len": "medium",
-    "desc": "직장 동료 세 사람이 가상자산 투자에 뛰어들면서 일상이 달라진다. 돈과 노동에 대한 현실적 고민을 빠른 호흡으로 풀어낸다."
+    "desc": "직장 동료 세 사람이 가상자산 투자에 뛰어들면서 일상이 달라진다. 돈과 노동에 대한 현실적 고민을 빠른 호흡으로 풀어낸다.",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "대화하듯 자연스럽고 편안한 문장",
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "사회"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "연수",
@@ -13869,7 +14108,39 @@ const compassCatalog=[
       "잔잔한"
     ],
     "len": "medium",
-    "desc": "일과 관계에서 마주하는 미묘한 감정과 현실을 담은 단편집이다. 구체적인 생활 묘사와 읽기 편한 문장이 돋보인다."
+    "desc": "일과 관계에서 마주하는 미묘한 감정과 현실을 담은 단편집이다. 구체적인 생활 묘사와 읽기 편한 문장이 돋보인다.",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "자아 탐색과 성장"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "대화하듯 자연스럽고 편안한 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "한국이 싫어서",
@@ -13885,7 +14156,40 @@ const compassCatalog=[
       "사색적인"
     ],
     "len": "medium",
-    "desc": "한국을 떠나 호주로 향한 여성이 행복과 생계의 조건을 고민한다. 솔직한 화자의 목소리로 사회적 질문을 풀어낸다."
+    "desc": "한국을 떠나 호주로 향한 여성이 행복과 생계의 조건을 고민한다. 솔직한 화자의 목소리로 사회적 질문을 풀어낸다.",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": []
+      },
+      "style": {
+        "core": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
+        "secondary": [
+          "재치와 풍자가 담긴 서술"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "성장소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "댓글부대",
@@ -13901,7 +14205,38 @@ const compassCatalog=[
       "묵직한"
     ],
     "len": "medium",
-    "desc": "온라인 여론을 조작하는 집단의 이야기를 통해 정보와 권력의 관계를 살핀다. 빠른 전개와 현실적인 문제의식이 특징이다."
+    "desc": "온라인 여론을 조작하는 집단의 이야기를 통해 정보와 권력의 관계를 살핀다. 빠른 전개와 현실적인 문제의식이 특징이다.",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "미스터리와 범죄"
+        ],
+        "secondary": []
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "사회"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "스릴러·범죄"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "재수사",
@@ -13917,7 +14252,45 @@ const compassCatalog=[
       "묵직한"
     ],
     "len": "long",
-    "desc": "오래된 살인 사건을 다시 조사하는 과정에서 범죄와 인간의 내면을 탐색한다. 수사 서사와 사유가 함께 전개된다."
+    "desc": "오래된 살인 사건을 다시 조사하는 과정에서 범죄와 인간의 내면을 탐색한다. 수사 서사와 사유가 함께 전개된다.",
+    "features": {
+      "topic": {
+        "core": [
+          "미스터리와 범죄",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "철학"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "추리·미스터리",
+          "스릴러·범죄"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "딸에 대하여",
@@ -13933,7 +14306,42 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "어머니가 딸의 삶과 자신이 돌보는 노인의 현실을 마주한다. 가족과 돌봄, 사회적 편견에 대한 질문을 던진다."
+    "desc": "어머니가 딸의 삶과 자신이 돌보는 노인의 현실을 마주한다. 가족과 돌봄, 사회적 편견에 대한 질문을 던진다.",
+    "features": {
+      "topic": {
+        "core": [
+          "가족과 세대",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "9번의 일",
@@ -13949,7 +14357,41 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "일터에서 점차 밀려나는 노동자의 삶을 따라간다. 노동과 존엄이 흔들리는 과정을 차분하게 그린다."
+    "desc": "일터에서 점차 밀려나는 노동자의 삶을 따라간다. 노동과 존엄이 흔들리는 과정을 차분하게 그린다.",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장"
+        ],
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "우아한 거짓말",
@@ -13965,7 +14407,42 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "한 소녀의 죽음 이후 가족과 친구들이 남겨진 흔적을 돌아본다. 관계 속 폭력과 침묵의 의미를 탐색한다."
+    "desc": "한 소녀의 죽음 이후 가족과 친구들이 남겨진 흔적을 돌아본다. 관계 속 폭력과 침묵의 의미를 탐색한다.",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "감정"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "성장소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "한 스푼의 시간",
@@ -13981,7 +14458,42 @@ const compassCatalog=[
       "사색적인"
     ],
     "len": "medium",
-    "desc": "세탁소에서 일하게 된 로봇이 사람들의 일상과 감정을 관찰한다. 인간다움과 시간의 의미를 조용히 탐색한다."
+    "desc": "세탁소에서 일하게 된 로봇이 사람들의 일상과 감정을 관찰한다. 인간다움과 시간의 의미를 조용히 탐색한다.",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "SF"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "저주토끼",
@@ -13997,7 +14509,42 @@ const compassCatalog=[
       "묵직한"
     ],
     "len": "medium",
-    "desc": "기괴한 사건과 환상적 존재를 통해 욕망과 권력의 문제를 드러내는 단편집이다. 공포와 풍자가 결합된 독특한 작품이다."
+    "desc": "기괴한 사건과 환상적 존재를 통해 욕망과 권력의 문제를 드러내는 단편집이다. 공포와 풍자가 결합된 독특한 작품이다.",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술",
+          "비유와 상징이 풍부한 문장"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "사회"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "호러·괴기",
+          "판타지"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "사랑의 꿈",
@@ -14013,7 +14560,40 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "여러 인물의 성장과 기억, 관계를 따라가는 단편집이다. 일상의 미묘한 감정과 서사의 빈틈을 섬세하게 다룬다."
+    "desc": "여러 인물의 성장과 기억, 관계를 따라가는 단편집이다. 일상의 미묘한 감정과 서사의 빈틈을 섬세하게 다룬다.",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "평범한 일상과 인간관계"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": [
+          "구조"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "참담한 빛",
@@ -14029,7 +14609,38 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": []
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "친애하고 친애하는",
@@ -14045,7 +14656,40 @@ const compassCatalog=[
       "잔잔한",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "가족과 세대"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실",
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": [
+          "감정"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "여름의 빌라",
@@ -14061,7 +14705,41 @@ const compassCatalog=[
       "잔잔한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망",
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "여운"
+        ],
+        "secondary": [
+          "문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "눈부신 안부",
@@ -14077,7 +14755,45 @@ const compassCatalog=[
       "따뜻한",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실",
+          "자아 탐색과 성장"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "여운",
+          "감정"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "성장소설"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "재와 빨강",
@@ -14093,7 +14809,44 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "몰입"
+        ],
+        "secondary": [
+          "철학"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "호러·괴기"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "홀",
@@ -14109,7 +14862,43 @@ const compassCatalog=[
       "긴장감 있는",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "인물"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "스릴러·범죄",
+          "호러·괴기"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "아오이가든",
@@ -14125,7 +14914,40 @@ const compassCatalog=[
       "기묘한",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성"
+        ],
+        "secondary": [
+          "몰입"
+        ]
+      },
+      "genre": {
+        "core": [
+          "호러·괴기"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "다른 사람",
@@ -14141,7 +14963,43 @@ const compassCatalog=[
       "긴장감 있는",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "미스터리와 범죄"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "구조"
+        ],
+        "secondary": [
+          "몰입"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "스릴러·범죄"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "대불호텔의 유령",
@@ -14157,7 +15015,43 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "독특하고 실험적인 서술 구조",
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "독창성",
+          "구조"
+        ],
+        "secondary": [
+          "문화"
+        ]
+      },
+      "genre": {
+        "core": [
+          "호러·괴기"
+        ],
+        "secondary": [
+          "순수문학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "괜찮은 사람",
@@ -14173,7 +15067,40 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "몰입",
+          "인물"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": [
+          "호러·괴기"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "아홉번째 파도",
@@ -14189,7 +15116,40 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "어제는 봄",
@@ -14205,7 +15165,38 @@ const compassCatalog=[
       "쓸쓸한",
       "묵직한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "가족과 세대"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": []
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "구경꾼들",
@@ -14221,7 +15212,39 @@ const compassCatalog=[
       "따뜻한",
       "쓸쓸한"
     ],
-    "len": "medium"
+    "len": "medium",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": []
+      },
+      "style": {
+        "core": [
+          "재치와 풍자가 담긴 서술",
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "인물",
+          "여운"
+        ],
+        "secondary": [
+          "독창성"
+        ]
+      },
+      "genre": {
+        "core": [
+          "순수문학"
+        ],
+        "secondary": []
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "베개를 베다",
