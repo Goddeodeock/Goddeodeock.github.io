@@ -12,6 +12,7 @@ choices('libraryGenre',data.flatMap(x=>x.genres));choices('libraryCountry',data.
 let page=0,randomOrder=new Map();
 function shuffle(){const items=[...data];for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]]}randomOrder=new Map(items.map((x,i)=>[x,i]));}
 shuffle();
+$lib('librarySort').value='random';
 const norm=s=>String(s??'').normalize('NFKC').toLocaleLowerCase().trim();
 function render(){
 const q=norm($lib('librarySearch').value).split(/\s+/).filter(Boolean),genre=$lib('libraryGenre').value,country=$lib('libraryCountry').value,era=$lib('libraryEra').value,len=$lib('libraryLength').value,order=$lib('librarySort').value;
@@ -27,7 +28,7 @@ $lib('librarySearch').addEventListener('input',resetPage);
 for(const id of ['libraryGenre','libraryCountry','libraryEra','libraryLength'])$lib(id).addEventListener('change',resetPage);
 $lib('librarySort').addEventListener('change',()=>{if($lib('librarySort').value==='random')shuffle();resetPage()});
 $lib('libraryShuffle').addEventListener('click',()=>{$lib('librarySort').value='random';shuffle();resetPage()});
-$lib('libraryReset').addEventListener('click',()=>{for(const id of ['librarySearch','libraryGenre','libraryCountry','libraryEra','libraryLength'])$lib(id).value='';$lib('librarySort').value='title';resetPage()});
+$lib('libraryReset').addEventListener('click',()=>{for(const id of ['librarySearch','libraryGenre','libraryCountry','libraryEra','libraryLength'])$lib(id).value='';$lib('librarySort').value='random';resetPage()});
 $lib('libraryList').addEventListener('click',e=>{const b=e.target.closest('[data-library-keyword]');if(b){$lib('librarySearch').value=b.dataset.libraryKeyword;resetPage();$lib('librarySearch').scrollIntoView({block:'center',behavior:'smooth'})}});
 function turn(n){page+=n;render();$lib('libraryCount').scrollIntoView({block:'start',behavior:'smooth'})}
 $lib('libraryPrev').addEventListener('click',()=>turn(-1));$lib('libraryNext').addEventListener('click',()=>turn(1));render();
