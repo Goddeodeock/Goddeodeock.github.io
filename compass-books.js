@@ -21202,5 +21202,190 @@ const compassCatalog=[
       "따뜻한"
     ],
     "len": "long"
+  },
+  {
+    "t": "섬: 멀어서, 그리운 것들 오롯하여라",
+    "a": "박미경",
+    "c": "한국",
+    "desc": "작가는 열아홉 섬을 찾아가 해녀와 집배원, 등대원 등 주민들의 일상과 생애를 기록한다. 섬의 풍경을 배경으로 그곳에 뿌리내린 사람들의 노동과 기억을 살피는 관찰형 산문집이다.",
+    "tags": [
+      "문화",
+      "인물",
+      "여운",
+      "사회"
+    ],
+    "moods": [
+      "잔잔한",
+      "사색적인"
+    ],
+    "len": "medium",
+    "originalYear": 2016,
+    "genres": [
+      "에세이·산문",
+      "여행·문화"
+    ],
+    "source": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=99634085",
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "자전거 여행",
+    "a": "김훈",
+    "c": "한국",
+    "desc": "자전거로 한국의 산골과 포구, 마을을 찾아가는 여정을 담았다. 풍경과 사람들의 생활, 땅에 남은 역사를 작가 특유의 밀도 높은 문장으로 기록한다.",
+    "tags": [
+      "문화",
+      "문장",
+      "여운"
+    ],
+    "moods": [
+      "사색적인",
+      "잔잔한"
+    ],
+    "len": "medium",
+    "originalYear": 2000,
+    "genres": [
+      "에세이·산문",
+      "여행·문화"
+    ],
+    "source": "https://book.nifos.go.kr/%24/10110/contents/5797230",
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "월든",
+    "a": "헨리 데이비드 소로",
+    "c": "미국",
+    "desc": "월든 호숫가의 오두막에서 지낸 경험을 토대로 자연과 노동, 소비에 관한 생각을 풀어낸다. 계절의 변화와 자급 생활을 관찰하며 인간에게 필요한 삶의 조건을 묻는다.",
+    "tags": [
+      "철학",
+      "문장",
+      "사회"
+    ],
+    "moods": [
+      "사색적인",
+      "잔잔한"
+    ],
+    "len": "medium",
+    "originalYear": 1854,
+    "genres": [
+      "에세이·산문",
+      "인문·철학"
+    ],
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "오로지 일본의 맛",
+    "a": "마이클 부스",
+    "c": "영국",
+    "desc": "저널리스트인 저자가 가족과 함께 일본 각지를 여행하며 음식과 식재료의 세계를 탐색한다. 요리사와 생산자를 만나 맛의 배경에 있는 기술과 생활문화를 유머러스하게 기록한다.",
+    "tags": [
+      "문화",
+      "유머",
+      "몰입"
+    ],
+    "moods": [
+      "유쾌한"
+    ],
+    "len": "medium",
+    "originalYear": 2009,
+    "genres": [
+      "에세이·산문",
+      "여행·문화"
+    ],
+    "source": "https://bookshop.yes24.com/goods/detail/59412496",
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "도시 읽는 CEO",
+    "a": "김진애",
+    "c": "한국",
+    "desc": "도시건축 전문가가 여러 도시의 거리와 광장, 생활공간을 통해 도시와 인간의 관계를 살핀다. 도시를 걸으며 발견한 경험을 바탕으로 공간과 사회의 복잡한 관계를 풀어낸다.",
+    "tags": [
+      "문화",
+      "사회",
+      "철학"
+    ],
+    "moods": [
+      "사색적인"
+    ],
+    "len": "medium",
+    "originalYear": 2009,
+    "genres": [
+      "인문·철학",
+      "여행·문화",
+      "에세이·산문"
+    ],
+    "source": "https://library.krihs.re.kr/index.htm/10110/contents/5938443",
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "세컨드핸드 타임",
+    "a": "스베틀라나 알렉시예비치",
+    "c": "벨라루스",
+    "desc": "소련 붕괴 전후를 살아온 사람들의 증언을 엮어 체제 변화가 개인의 삶에 남긴 흔적을 기록한다. 서로 다른 기억과 가치관이 교차하는 목소리들을 통해 역사와 일상의 간극을 보여 준다.",
+    "tags": [
+      "사회",
+      "인물",
+      "문화",
+      "여운"
+    ],
+    "moods": [
+      "묵직한",
+      "사색적인"
+    ],
+    "len": "long",
+    "originalYear": 2013,
+    "genres": [
+      "역사·사회",
+      "에세이·산문"
+    ],
+    "source": "https://www.yes24.com/product/goods/24018366",
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "여행의 기술",
+    "a": "알랭 드 보통",
+    "c": "스위스",
+    "desc": "여행을 떠나기 전의 기대부터 낯선 장소에서의 경험까지 여행의 여러 순간을 탐구한다. 문학과 회화, 철학의 사례를 곁들여 우리가 풍경을 바라보는 방식과 여행의 의미를 돌아본다.",
+    "tags": [
+      "철학",
+      "문화",
+      "문장"
+    ],
+    "moods": [
+      "사색적인"
+    ],
+    "len": "medium",
+    "originalYear": 2002,
+    "genres": [
+      "에세이·산문",
+      "여행·문화",
+      "인문·철학"
+    ],
+    "source": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=506205",
+    "reviewPriority": "after-existing"
+  },
+  {
+    "t": "향모를 땋으며",
+    "a": "로빈 월 키머러",
+    "c": "미국",
+    "desc": "식물생태학자인 저자가 식물에 관한 과학적 지식과 포타와토미족의 전통적 지혜를 자신의 경험과 엮는다. 자연을 일방적으로 이용하는 대신 서로 주고받는 관계를 맺는 방법을 사유하는 생태 산문이다.",
+    "tags": [
+      "철학",
+      "문화",
+      "문장",
+      "사회"
+    ],
+    "moods": [
+      "사색적인",
+      "따뜻한"
+    ],
+    "len": "long",
+    "originalYear": 2013,
+    "genres": [
+      "에세이·산문",
+      "과학·기술"
+    ],
+    "source": "https://bnk.kpipa.or.kr/home/v3/addition/adiPromoMetaDataView/seq_20240214085119564525",
+    "reviewPriority": "after-existing"
   }
 ];
