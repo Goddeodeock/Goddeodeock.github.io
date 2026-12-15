@@ -24986,7 +24986,48 @@ const compassCatalog=[
       "여행·문화"
     ],
     "source": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=99634085",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "역사와 시대의 변화"
+        ],
+        "secondary": [
+          "가족과 세대",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글",
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "여행·문화"
+        ],
+        "secondary": [
+          "역사·사회"
+        ]
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "인물"
+        ],
+        "secondary": [
+          "여운",
+          "사회"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "자전거 여행",
@@ -25009,7 +25050,45 @@ const compassCatalog=[
       "여행·문화"
     ],
     "source": "https://book.nifos.go.kr/%24/10110/contents/5797230",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "역사와 시대의 변화"
+        ],
+        "secondary": [
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": [
+          "철학적 질문을 던지는 서술"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "여행·문화"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "문화"
+        ],
+        "secondary": [
+          "여운",
+          "철학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "월든",
@@ -25031,7 +25110,45 @@ const compassCatalog=[
       "에세이·산문",
       "인문·철학"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계"
+        ]
+      },
+      "style": {
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "비유와 상징이 풍부한 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "인문·철학"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "문장"
+        ],
+        "secondary": [
+          "사회",
+          "여운"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "오로지 일본의 맛",
@@ -25053,7 +25170,44 @@ const compassCatalog=[
       "여행·문화"
     ],
     "source": "https://bookshop.yes24.com/goods/detail/59412496",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "대화하듯 자연스럽고 편안한 문장",
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "여행·문화"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "유머"
+        ],
+        "secondary": [
+          "몰입"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "도시 읽는 CEO",
@@ -25076,7 +25230,46 @@ const compassCatalog=[
       "에세이·산문"
     ],
     "source": "https://library.krihs.re.kr/index.htm/10110/contents/5938443",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "역사와 시대의 변화"
+        ]
+      },
+      "style": {
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "인문·철학",
+          "여행·문화"
+        ],
+        "secondary": [
+          "에세이·산문"
+        ]
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "사회"
+        ],
+        "secondary": [
+          "철학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "세컨드핸드 타임",
@@ -25100,7 +25293,49 @@ const compassCatalog=[
       "에세이·산문"
     ],
     "source": "https://www.yes24.com/product/goods/24018366",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "역사와 시대의 변화",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "가족과 세대",
+          "인간의 심리와 욕망",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "genre": {
+        "core": [
+          "역사·사회"
+        ],
+        "secondary": [
+          "에세이·산문"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "인물",
+          "문화"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "여행의 기술",
@@ -25123,7 +25358,47 @@ const compassCatalog=[
       "인문·철학"
     ],
     "source": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=506205",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "인문·철학"
+        ],
+        "secondary": [
+          "여행·문화",
+          "예술·문화예술"
+        ]
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "문화"
+        ],
+        "secondary": [
+          "문장"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "향모를 땋으며",
@@ -25147,7 +25422,50 @@ const compassCatalog=[
       "과학·기술"
     ],
     "source": "https://bnk.kpipa.or.kr/home/v3/addition/adiPromoMetaDataView/seq_20240214085119564525",
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "자아 탐색과 성장",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "역사와 시대의 변화"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "풍경과 공간이 생생하게 그려지는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "과학·기술"
+        ],
+        "secondary": [
+          "인문·철학"
+        ]
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "문화",
+          "문장"
+        ],
+        "secondary": [
+          "사회",
+          "여운"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "명랑한 은둔자",
@@ -25164,7 +25482,48 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "인간의 심리와 욕망",
+          "자아 탐색과 성장"
+        ],
+        "secondary": [
+          "가족과 세대",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "관계",
+          "인물",
+          "철학"
+        ],
+        "secondary": [
+          "문장",
+          "여운"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "욕구들",
@@ -25181,7 +25540,48 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": [
+          "인문·철학",
+          "역사·사회"
+        ]
+      },
+      "experience": {
+        "core": [
+          "사회",
+          "철학",
+          "인물"
+        ],
+        "secondary": [
+          "문장"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "외로운 도시",
@@ -25198,7 +25598,48 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "자아 탐색과 성장",
+          "사회 문제와 도덕적 갈등"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "예술·문화예술"
+        ],
+        "secondary": [
+          "인문·철학"
+        ]
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "철학",
+          "인물"
+        ],
+        "secondary": [
+          "사회"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "아픈 몸을 살다",
@@ -25215,7 +25656,47 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실",
+          "사회 문제와 도덕적 갈등"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망",
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "인문·철학"
+        ],
+        "secondary": [
+          "역사·사회"
+        ]
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "사회"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "헤아려 본 슬픔",
@@ -25232,7 +25713,47 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "사랑과 이별",
+          "인간의 심리와 욕망",
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글",
+          "철학적 질문을 던지는 서술"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": [
+          "인문·철학"
+        ]
+      },
+      "experience": {
+        "core": [
+          "철학",
+          "감정",
+          "여운"
+        ],
+        "secondary": [
+          "문장"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "상실",
@@ -25249,7 +25770,45 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "사랑과 이별",
+          "가족과 세대",
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "철학적 질문을 던지는 서술"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "감정",
+          "여운"
+        ],
+        "secondary": [
+          "인물"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "사는 게 뭐라고",
@@ -25266,7 +25825,46 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "인간의 심리와 욕망"
+        ],
+        "secondary": [
+          "가족과 세대",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "대화하듯 자연스럽고 편안한 문장",
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "유머",
+          "관계"
+        ],
+        "secondary": [
+          "인물",
+          "문장"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "죽는 게 뭐라고",
@@ -25283,7 +25881,46 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "평범한 일상과 인간관계",
+          "가족과 세대",
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "대화하듯 자연스럽고 편안한 문장",
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": [
+          "철학적 질문을 던지는 서술"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "유머",
+          "여운"
+        ],
+        "secondary": [
+          "철학",
+          "문장"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "자식이 뭐라고",
@@ -25300,7 +25937,44 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "가족과 세대"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망"
+        ]
+      },
+      "style": {
+        "core": [
+          "대화하듯 자연스럽고 편안한 문장",
+          "재치와 풍자가 담긴 서술"
+        ],
+        "secondary": [
+          "간결하고 군더더기 없는 문장"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "관계",
+          "유머",
+          "인물"
+        ],
+        "secondary": [
+          "여운"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "상처 없는 계절",
@@ -25317,7 +25991,46 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "가족과 세대",
+          "삶과 죽음, 상실"
+        ],
+        "secondary": [
+          "인간의 심리와 욕망",
+          "자아 탐색과 성장"
+        ]
+      },
+      "style": {
+        "core": [
+          "비유와 상징이 풍부한 문장",
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문장",
+          "감정",
+          "여운"
+        ],
+        "secondary": [
+          "관계"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   },
   {
     "t": "여행하는 나무",
@@ -25334,6 +26047,45 @@ const compassCatalog=[
     "genres": [
       "에세이·산문"
     ],
-    "reviewPriority": "after-existing"
+    "reviewPriority": "after-existing",
+    "features": {
+      "topic": {
+        "core": [
+          "평범한 일상과 인간관계",
+          "낯선 세계와 비현실적 경험"
+        ],
+        "secondary": [
+          "자아 탐색과 성장",
+          "삶과 죽음, 상실"
+        ]
+      },
+      "style": {
+        "core": [
+          "간결하고 군더더기 없는 문장",
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
+        "secondary": [
+          "철학적 질문을 던지는 서술"
+        ]
+      },
+      "genre": {
+        "core": [
+          "에세이·산문",
+          "여행·문화"
+        ],
+        "secondary": []
+      },
+      "experience": {
+        "core": [
+          "문화",
+          "문장",
+          "여운"
+        ],
+        "secondary": [
+          "철학"
+        ]
+      }
+    },
+    "classificationStatus": "provisional"
   }
 ];
