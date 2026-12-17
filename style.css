@@ -80,3 +80,9 @@ nav{width:100%;display:flex;flex-wrap:nowrap;justify-content:space-between;gap:0
 .magazine-body .detail-source{font-size:11px;line-height:1.6;margin:0}
 .magazine-body a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:650px){.magazine-article{padding:28px 0 34px}.magazine-heading{grid-template-columns:minmax(0,105px) minmax(0,1fr);gap:18px;margin-bottom:24px}.magazine-title h3{font-size:26px}.magazine-author{font-size:15px}.magazine-heading .cover.real img{max-height:165px}.magazine-body section{margin-bottom:24px}}
+
+/* Home: breathing room around the weekly issue heading */
+#home > .hero{margin-bottom:32px}
+#home > .hero + .section{padding-top:32px}
+#homeIssueTitle{margin-bottom:32px}
+@media(max-width:650px){#home > .hero{margin-bottom:24px}#home > .hero + .section{padding-top:28px}#homeIssueTitle{margin-bottom:28px}}
