@@ -4,7 +4,7 @@ const editionCards=(e,home=false)=>(home?e.books:e.books.slice(0,3)).map((b,i)=>
 
 // 완독 후 ISBN별로 등록: 'ISBN': { rating: 3.5, review: '한줄평' }
 const ownerNotes = {
- '9788937460937': { rating: 3, review: '읽는 내내 꿈을 꾸는 듯했다.' }
+ '9788937460937': { rating: 3, review: '읽는 내내 꿈속에 있는 듯한 분위기. 난해한 구성은 어지럽지만 읽다 보면 자연스럽게 흐름에 몸을 맡기게 됨.' }
 };
 function marginalia({isbn}){
  const {rating,review}=ownerNotes[isbn] || {};
