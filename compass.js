@@ -3,12 +3,14 @@ const books=[{t:'키친',a:'요시모토 바나나',c:'일본',color:'#65765d',d
 const editionCards=(e,home=false)=>(home?e.books:e.books.slice(0,3)).map((b,i)=>card(b,i,i>=3?'NONFICTION · 비문학':undefined)).join('');
 
 // 완독 후 ISBN별로 등록: 'ISBN': { rating: 3.5, review: '한줄평' }
-const jieunNotes = {};
+const ownerNotes = {
+ '9788937460937': { rating: 3, review: '읽는 내내 꿈을 꾸는 듯했다.' }
+};
 function marginalia({isbn}){
- const {rating,review}=jieunNotes[isbn] || {};
+ const {rating,review}=ownerNotes[isbn] || {};
  if(!Number.isInteger(rating*2)||typeof rating!=='number'||rating<0||rating>5||typeof review!=='string'||!review.trim()) return '';
  const line=review.trim().replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
- return `<aside class="marginalia"><em>Jieun’s Marginalia</em>
+ return `<aside class="marginalia"><em>Owner’s Marginalia</em>
  <div aria-label="5점 만점에 ${rating}점"><span class="note-stars" aria-hidden="true">★★★★★<span style="width:${rating*20}%">★★★★★</span></span> ${rating.toFixed(1)}</div>
  <p>${line}</p></aside>`;
 }
