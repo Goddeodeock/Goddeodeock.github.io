@@ -2161,6 +2161,7 @@ const compassCatalog=[
   },
   {
     "t": "인생",
+    "originalYear": 1993,
     "a": "위화",
     "c": "중국",
     "tags": [
@@ -3193,6 +3194,7 @@ const compassCatalog=[
   },
   {
     "t": "치인의 사랑",
+    "originalYear": 1925,
     "a": "다니자키 준이치로",
     "c": "일본",
     "tags": [
@@ -3504,6 +3506,7 @@ const compassCatalog=[
   },
   {
     "t": "타인의 얼굴",
+    "originalYear": 1964,
     "a": "아베 코보",
     "c": "일본",
     "tags": [
@@ -3557,6 +3560,7 @@ const compassCatalog=[
   },
   {
     "t": "상자 인간",
+    "originalYear": 1973,
     "a": "아베 코보",
     "c": "일본",
     "tags": [
@@ -3607,6 +3611,7 @@ const compassCatalog=[
   },
   {
     "t": "밀회",
+    "originalYear": 1977,
     "a": "아베 코보",
     "c": "일본",
     "tags": [
@@ -3655,6 +3660,7 @@ const compassCatalog=[
   },
   {
     "t": "호텔 아이리스",
+    "originalYear": 1996,
     "a": "오가와 요코",
     "c": "일본",
     "tags": [
@@ -3703,6 +3709,7 @@ const compassCatalog=[
   },
   {
     "t": "은밀한 결정",
+    "originalYear": 1994,
     "a": "오가와 요코",
     "c": "일본",
     "tags": [
@@ -3805,6 +3812,7 @@ const compassCatalog=[
   },
   {
     "t": "센세이의 가방",
+    "originalYear": 2001,
     "a": "가와카미 히로미",
     "c": "일본",
     "tags": [
@@ -3908,6 +3916,7 @@ const compassCatalog=[
   },
   {
     "t": "헤븐",
+    "originalYear": 2009,
     "a": "가와카미 미에코",
     "c": "일본",
     "tags": [
@@ -4058,6 +4067,7 @@ const compassCatalog=[
   },
   {
     "t": "밤의 피크닉",
+    "originalYear": 2004,
     "a": "온다 리쿠",
     "c": "일본",
     "tags": [
@@ -4112,6 +4122,7 @@ const compassCatalog=[
   },
   {
     "t": "꿀벌과 천둥",
+    "originalYear": 2016,
     "a": "온다 리쿠",
     "c": "일본",
     "tags": [
