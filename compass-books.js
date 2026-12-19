@@ -1889,7 +1889,7 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "광주 민주화운동의 상처와 기억을 여러 목소리로 그린다. 광주 민주화운동의 기억을 여러 목소리로 되짚으며 살아남은 사람들의 고통을 살핀다.",
+    "desc": "1980년 광주에서 중학생 동호는 희생자들을 수습하는 일을 돕는다. 이후 서로 다른 인물들의 목소리를 통해 국가 폭력이 남긴 상처와 기억을 지켜야 하는 이유를 살핀다.",
     "features": {
       "topic": {
         "core": [
@@ -1930,7 +1930,8 @@ const compassCatalog=[
         ]
       }
     },
-    "classificationStatus": "provisional"
+    "classificationStatus": "provisional",
+    "originalYear": 2014
   },
   {
     "t": "쇼코의 미소",
@@ -1946,7 +1947,7 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "서로 다른 환경에서 살아온 사람들이 만남과 이별을 경험하는 단편집이다. 관계의 거리와 뒤늦게 이해되는 감정을 섬세하게 그린다.",
+    "desc": "표제작에서는 한국의 소유와 일본의 쇼코가 고등학생 시절 만나 서로의 삶에 흔적을 남긴다. 여러 단편을 통해 국경과 세대, 시간의 차이 속에서 타인을 이해하려는 마음과 관계의 한계를 살핀다.",
     "features": {
       "topic": {
         "core": [
@@ -1985,7 +1986,8 @@ const compassCatalog=[
         "secondary": []
       }
     },
-    "classificationStatus": "provisional"
+    "classificationStatus": "provisional",
+    "originalYear": 2016
   },
   {
     "t": "밝은 밤",
@@ -2001,7 +2003,7 @@ const compassCatalog=[
       "쓸쓸한"
     ],
     "len": "medium",
-    "desc": "여성 여러 세대의 삶과 기억을 연결한다. 할머니의 이야기를 따라 여러 세대 여성들의 삶과 우정이 현재의 화자에게 이어진다.",
+    "desc": "할머니와 다시 만난 화자는 황해도에서 태어난 증조할머니의 삶을 비롯해 여성 네 세대의 이야기를 듣는다. 시대의 차별과 가족의 굴곡을 견디게 한 여성들의 우정이 현재의 삶과 이어진다.",
     "features": {
       "topic": {
         "core": [
@@ -2043,7 +2045,8 @@ const compassCatalog=[
         ]
       }
     },
-    "classificationStatus": "provisional"
+    "classificationStatus": "provisional",
+    "originalYear": 2021
   },
   {
     "t": "달러구트 꿈 백화점",
@@ -2381,7 +2384,7 @@ const compassCatalog=[
       "사색적인"
     ],
     "len": "medium",
-    "desc": "살충제가 생태계에 미치는 영향을 탐구한다. 살충제 사용이 생태계에 미치는 영향을 구체적인 사례로 설명하며 인간의 책임을 묻는다.",
+    "desc": "생물학자 레이첼 카슨은 DDT 등 살충제가 토양과 물, 야생동물에 미치는 영향을 사례와 연구를 통해 추적한다. 해충 방제라는 목적이 생태계 전체와 인간의 건강에 어떤 대가를 요구하는지 묻는다.",
     "features": {
       "topic": {
         "core": [
@@ -2412,7 +2415,8 @@ const compassCatalog=[
         ]
       }
     },
-    "classificationStatus": "provisional"
+    "classificationStatus": "provisional",
+    "originalYear": 1962
   },
   {
     "t": "이기적 유전자",
