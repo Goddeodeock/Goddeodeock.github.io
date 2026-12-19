@@ -1,6 +1,7 @@
 const compassCatalog=[
   {
     "t": "설국",
+    "originalYear": 1937,
     "a": "가와바타 야스나리",
     "c": "일본",
     "tags": [
@@ -215,6 +216,7 @@ const compassCatalog=[
   },
   {
     "t": "무사시노",
+    "originalYear": 1901,
     "a": "구니키다 돗포",
     "c": "일본",
     "tags": [
@@ -2055,6 +2057,7 @@ const compassCatalog=[
   },
   {
     "t": "달러구트 꿈 백화점",
+    "originalYear": 2020,
     "a": "이미예",
     "c": "한국",
     "tags": [
@@ -2105,6 +2108,7 @@ const compassCatalog=[
   },
   {
     "t": "삼체",
+    "originalYear": 2008,
     "a": "류츠신",
     "c": "중국",
     "tags": [
@@ -2328,6 +2332,7 @@ const compassCatalog=[
   },
   {
     "t": "사피엔스",
+    "originalYear": 2011,
     "a": "유발 하라리",
     "c": "이스라엘",
     "tags": [
@@ -2616,6 +2621,7 @@ const compassCatalog=[
   },
   {
     "t": "산소리",
+    "originalYear": 1954,
     "a": "가와바타 야스나리",
     "c": "일본",
     "tags": [
@@ -2671,6 +2677,7 @@ const compassCatalog=[
   },
   {
     "t": "천 마리 학",
+    "originalYear": 1952,
     "a": "가와바타 야스나리",
     "c": "일본",
     "tags": [
@@ -2774,6 +2781,7 @@ const compassCatalog=[
   },
   {
     "t": "가면의 고백",
+    "originalYear": 1949,
     "a": "미시마 유키오",
     "c": "일본",
     "tags": [
@@ -2827,6 +2835,7 @@ const compassCatalog=[
   },
   {
     "t": "사양",
+    "originalYear": 1947,
     "a": "다자이 오사무",
     "c": "일본",
     "tags": [
@@ -2976,6 +2985,7 @@ const compassCatalog=[
   },
   {
     "t": "문",
+    "originalYear": 1911,
     "a": "나쓰메 소세키",
     "c": "일본",
     "tags": [
@@ -3026,6 +3036,7 @@ const compassCatalog=[
   },
   {
     "t": "산시로",
+    "originalYear": 1909,
     "a": "나쓰메 소세키",
     "c": "일본",
     "tags": [
@@ -3332,6 +3343,7 @@ const compassCatalog=[
   },
   {
     "t": "침묵",
+    "originalYear": 1966,
     "a": "엔도 슈사쿠",
     "c": "일본",
     "tags": [
@@ -3389,6 +3401,7 @@ const compassCatalog=[
   },
   {
     "t": "깊은 강",
+    "originalYear": 1993,
     "a": "엔도 슈사쿠",
     "c": "일본",
     "tags": [
@@ -3439,6 +3452,7 @@ const compassCatalog=[
   },
   {
     "t": "개인적인 체험",
+    "originalYear": 1964,
     "a": "오에 겐자부로",
     "c": "일본",
     "tags": [
