@@ -1583,6 +1583,7 @@ const compassCatalog=[
   },
   {
     "t": "빌러비드",
+    "originalYear": 1987,
     "a": "토니 모리슨",
     "c": "미국",
     "tags": [
@@ -1643,6 +1644,7 @@ const compassCatalog=[
   },
   {
     "t": "백년의 고독",
+    "originalYear": 1967,
     "a": "가브리엘 가르시아 마르케스",
     "c": "콜롬비아",
     "tags": [
@@ -1704,6 +1706,7 @@ const compassCatalog=[
   },
   {
     "t": "픽션들",
+    "originalYear": 1944,
     "a": "호르헤 루이스 보르헤스",
     "c": "아르헨티나",
     "tags": [
@@ -1761,6 +1764,7 @@ const compassCatalog=[
   },
   {
     "t": "영혼의 집",
+    "originalYear": 1982,
     "a": "이사벨 아옌데",
     "c": "칠레",
     "tags": [
@@ -1820,6 +1824,7 @@ const compassCatalog=[
   },
   {
     "t": "채식주의자",
+    "originalYear": 2007,
     "a": "한강",
     "c": "한국",
     "tags": [
@@ -2207,6 +2212,7 @@ const compassCatalog=[
   },
   {
     "t": "연을 쫓는 아이",
+    "originalYear": 2003,
     "a": "할레드 호세이니",
     "c": "아프가니스탄",
     "tags": [
@@ -2267,6 +2273,7 @@ const compassCatalog=[
   },
   {
     "t": "모든 것이 산산이 부서지다",
+    "originalYear": 1958,
     "a": "치누아 아체베",
     "c": "나이지리아",
     "tags": [
@@ -2420,6 +2427,7 @@ const compassCatalog=[
   },
   {
     "t": "이기적 유전자",
+    "originalYear": 1976,
     "a": "리처드 도킨스",
     "c": "영국",
     "tags": [
@@ -2461,6 +2469,7 @@ const compassCatalog=[
   },
   {
     "t": "물고기는 존재하지 않는다",
+    "originalYear": 2020,
     "a": "룰루 밀러",
     "c": "미국",
     "tags": [
@@ -2515,6 +2524,7 @@ const compassCatalog=[
   },
   {
     "t": "아내를 모자로 착각한 남자",
+    "originalYear": 1985,
     "a": "올리버 색스",
     "c": "영국",
     "tags": [
@@ -2562,6 +2572,7 @@ const compassCatalog=[
   },
   {
     "t": "총 균 쇠",
+    "originalYear": 1997,
     "a": "재레드 다이아몬드",
     "c": "미국",
     "tags": [
@@ -6043,6 +6054,7 @@ const compassCatalog=[
   },
   {
     "t": "세월",
+    "originalYear": 2008,
     "a": "아니 에르노",
     "c": "프랑스",
     "tags": [
@@ -6096,6 +6108,7 @@ const compassCatalog=[
   },
   {
     "t": "남자의 자리",
+    "originalYear": 1983,
     "a": "아니 에르노",
     "c": "프랑스",
     "tags": [
@@ -6147,6 +6160,7 @@ const compassCatalog=[
   },
   {
     "t": "연인",
+    "originalYear": 1984,
     "a": "마르그리트 뒤라스",
     "c": "프랑스",
     "tags": [
@@ -6522,6 +6536,7 @@ const compassCatalog=[
   },
   {
     "t": "구토",
+    "originalYear": 1938,
     "a": "장폴 사르트르",
     "c": "프랑스",
     "tags": [
