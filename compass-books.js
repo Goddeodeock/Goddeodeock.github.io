@@ -3763,6 +3763,7 @@ const compassCatalog=[
   },
   {
     "t": "임신 캘린더",
+    "originalYear": 1991,
     "a": "오가와 요코",
     "c": "일본",
     "tags": [
@@ -3865,6 +3866,7 @@ const compassCatalog=[
   },
   {
     "t": "뱀을 밟다",
+    "originalYear": 1996,
     "a": "가와카미 히로미",
     "c": "일본",
     "tags": [
@@ -3967,6 +3969,7 @@ const compassCatalog=[
   },
   {
     "t": "빙벽",
+    "originalYear": 1957,
     "a": "이노우에 야스시",
     "c": "일본",
     "tags": [
@@ -4175,6 +4178,7 @@ const compassCatalog=[
   },
   {
     "t": "양과 강철의 숲",
+    "originalYear": 2015,
     "a": "미야시타 나츠",
     "c": "일본",
     "tags": [
@@ -4226,6 +4230,7 @@ const compassCatalog=[
   },
   {
     "t": "달팽이 식당",
+    "originalYear": 2008,
     "a": "오가와 이토",
     "c": "일본",
     "tags": [
@@ -4278,6 +4283,7 @@ const compassCatalog=[
   },
   {
     "t": "츠바키 문구점",
+    "originalYear": 2016,
     "a": "오가와 이토",
     "c": "일본",
     "tags": [
@@ -4329,6 +4335,7 @@ const compassCatalog=[
   },
   {
     "t": "반짝반짝 빛나는",
+    "originalYear": 1991,
     "a": "에쿠니 가오리",
     "c": "일본",
     "tags": [
@@ -4429,6 +4436,7 @@ const compassCatalog=[
   },
   {
     "t": "도쿄 타워",
+    "originalYear": 2005,
     "a": "릴리 프랭키",
     "c": "일본",
     "tags": [
@@ -4480,6 +4488,7 @@ const compassCatalog=[
   },
   {
     "t": "걸",
+    "originalYear": 2006,
     "a": "오쿠다 히데오",
     "c": "일본",
     "tags": [
@@ -4529,6 +4538,7 @@ const compassCatalog=[
   },
   {
     "t": "공중그네",
+    "originalYear": 2004,
     "a": "오쿠다 히데오",
     "c": "일본",
     "tags": [
@@ -4578,6 +4588,7 @@ const compassCatalog=[
   },
   {
     "t": "골든 슬럼버",
+    "originalYear": 2007,
     "a": "이사카 고타로",
     "c": "일본",
     "tags": [
@@ -4627,6 +4638,7 @@ const compassCatalog=[
   },
   {
     "t": "사신 치바",
+    "originalYear": 2005,
     "a": "이사카 고타로",
     "c": "일본",
     "tags": [
@@ -4727,6 +4739,7 @@ const compassCatalog=[
   },
   {
     "t": "밤의 여행자들",
+    "originalYear": 2013,
     "a": "윤고은",
     "c": "한국",
     "tags": [
@@ -4776,6 +4789,7 @@ const compassCatalog=[
   },
   {
     "t": "우리가 빛의 속도로 갈 수 없다면",
+    "originalYear": 2019,
     "a": "김초엽",
     "c": "한국",
     "tags": [
@@ -4875,6 +4889,7 @@ const compassCatalog=[
   },
   {
     "t": "천 개의 파랑",
+    "originalYear": 2020,
     "a": "천선란",
     "c": "한국",
     "tags": [
