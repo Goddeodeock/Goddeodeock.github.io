@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "scope": "한국어 종이책 분량만 검증. t+a로 대조. matched=기존 일치, corrected=교정, deferred=보류, 기록 없음=미기록. 판본은 source 기준. 전체 정밀 검증과 별개.",
+  "records": [
+    {
+      "t": "설국",
+      "a": "가와바타 야스나리",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 256,
+      "source": "https://www.yes24.com/product/goods/141201009",
+      "isbn": "9788931024340",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "나를 보내지 마",
+      "a": "가즈오 이시구로",
+      "status": "corrected",
+      "len": "long",
+      "pages": 500,
+      "source": "https://www.yes24.com/product/goods/100327024",
+      "isbn": "9788937444371",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "데미안",
+      "a": "헤르만 헤세",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 242,
+      "source": "https://minumsa.minumsa.com/book/1713/?view=reader",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "싯다르타",
+      "a": "헤르만 헤세",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 244,
+      "source": "https://minumsa.minumsa.com/book/400/",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "페스트",
+      "a": "알베르 카뮈",
+      "status": "corrected",
+      "len": "long",
+      "pages": 508,
+      "source": "https://minumsa.minumsa.com/book/2489/?pg-mylib1=5",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "체호프 단편선",
+      "a": "안톤 체호프",
+      "status": "matched",
+      "len": "medium",
+      "pages": 208,
+      "source": "https://minumsa.minumsa.com/book/1739/",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "위대한 개츠비",
+      "a": "F. 스콧 피츠제럴드",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 288,
+      "source": "https://minumsa.minumsa.com/book/1744/",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "픽션들",
+      "a": "호르헤 루이스 보르헤스",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 264,
+      "source": "https://minumsa.minumsa.com/book/2547/",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "침묵의 봄",
+      "a": "레이첼 카슨",
+      "status": "corrected",
+      "len": "long",
+      "pages": 504,
+      "source": "https://www.yes24.com/product/goods/126181478",
+      "isbn": "9788962632729",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "풀베개",
+      "a": "나쓰메 소세키",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 248,
+      "source": "https://m.yes24.com/goods/detail/143879204",
+      "isbn": "9791198631541",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "지상의 양식",
+      "a": "앙드레 지드",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 356,
+      "source": "https://minumsa.minumsa.com/book/2033/?view=print",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "어둠의 왼손",
+      "a": "어슐러 K. 르 귄",
+      "status": "corrected",
+      "len": "long",
+      "pages": 420,
+      "source": "https://m.yes24.com/goods/detail/14536114",
+      "isbn": "9788952771827",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "당신 인생의 이야기",
+      "a": "테드 창",
+      "status": "corrected",
+      "len": "long",
+      "pages": 428,
+      "source": "https://www.yes24.com/Product/Goods/1430569",
+      "isbn": "9788989571308",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "숨",
+      "a": "테드 창",
+      "status": "corrected",
+      "len": "long",
+      "pages": 520,
+      "source": "https://www.yes24.com/product/goods/72349693",
+      "isbn": "9791164050277",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "올리브 키터리지",
+      "a": "엘리자베스 스트라우트",
+      "status": "corrected",
+      "len": "long",
+      "pages": 496,
+      "source": "https://m.yes24.com/Goods/Detail/3799551",
+      "isbn": "9788954611152",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "파이 이야기",
+      "a": "얀 마텔",
+      "status": "corrected",
+      "len": "long",
+      "pages": 476,
+      "source": "https://www.yes24.com/product/Goods/108391144",
+      "isbn": "9791160262780",
+      "checkedOn": "2026-12-21",
+      "commit": "edf18ba868a5"
+    },
+    {
+      "t": "인간 실격",
+      "a": "다자이 오사무",
+      "status": "matched",
+      "len": "short",
+      "pages": 196,
+      "source": "https://minumsa.minumsa.com/book/1771/?pg-mylib0=2&pg-mylib1=3",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "사양",
+      "a": "다자이 오사무",
+      "status": "matched",
+      "len": "short",
+      "pages": 188,
+      "source": "https://minumsa.minumsa.com/book/13645/?view=print",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "카타리나 블룸의 잃어버린 명예",
+      "a": "하인리히 뵐",
+      "status": "matched",
+      "len": "short",
+      "pages": 180,
+      "source": "https://minumsa.minumsa.com/book/2112/?view=reader",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "자기만의 방",
+      "a": "버지니아 울프",
+      "status": "matched",
+      "len": "short",
+      "pages": 168,
+      "source": "https://minumsa.minumsa.com/book/10787/?view=print",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "밤의 피크닉",
+      "a": "온다 리쿠",
+      "status": "matched",
+      "len": "medium",
+      "pages": 364,
+      "source": "https://www.yes24.com/product/goods/1779749",
+      "isbn": "9788937830891",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "피프티 피플",
+      "a": "정세랑",
+      "status": "matched",
+      "len": "long",
+      "pages": 488,
+      "source": "https://www.yes24.com/product/goods/103102524",
+      "isbn": "9788936434540",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "참을 수 없는 존재의 가벼움",
+      "a": "밀란 쿤데라",
+      "status": "matched",
+      "len": "long",
+      "pages": 507,
+      "source": "https://www.yes24.com/product/goods/6035850",
+      "isbn": "9788937484063",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "몰락하는 자",
+      "a": "토마스 베른하르트",
+      "status": "matched",
+      "len": "short",
+      "pages": 184,
+      "source": "https://www.yes24.com/product/goods/5630968?ReviewYn=Y",
+      "isbn": "9788954615679",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "체리새우: 비밀글입니다",
+      "a": "황영미",
+      "status": "corrected",
+      "len": "short",
+      "pages": 200,
+      "source": "https://www.yes24.com/Product/Goods/69240128?reviewYn=Y",
+      "checkedOn": "2026-12-21",
+      "commit": "42f522a63fc0"
+    },
+    {
+      "t": "이슬라",
+      "a": "김성중",
+      "status": "corrected",
+      "len": "short",
+      "pages": 157,
+      "source": "https://books.google.com/books?id=PiYdwAEACAAJ",
+      "isbn": "9788972759577",
+      "checkedOn": "2026-12-21",
+      "commit": "70576662ccef"
+    },
+    {
+      "t": "유령",
+      "a": "정용준",
+      "status": "corrected",
+      "len": "short",
+      "pages": 196,
+      "source": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=172261206",
+      "isbn": "9788972759324",
+      "checkedOn": "2026-12-21",
+      "commit": "70576662ccef"
+    },
+    {
+      "t": "파견자들",
+      "a": "김초엽",
+      "status": "corrected",
+      "len": "long",
+      "pages": 432,
+      "source": "https://publion.co.kr/book/23/",
+      "isbn": "9791191587524",
+      "checkedOn": "2026-12-21",
+      "commit": "70576662ccef"
+    },
+    {
+      "t": "사랑",
+      "a": "마러이 샨도르",
+      "status": "corrected",
+      "len": "medium",
+      "pages": 334,
+      "source": "https://www.yes24.com/product/goods/374981",
+      "isbn": "9788981336325",
+      "checkedOn": "2026-12-21",
+      "commit": "70576662ccef"
+    },
+    {
+      "t": "이기적 유전자",
+      "a": "리처드 도킨스",
+      "status": "matched",
+      "len": "long",
+      "pages": 432,
+      "source": "https://www.eulyoo.co.kr/books/book_view.php?idx=374",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "댓글부대",
+      "a": "장강명",
+      "status": "matched",
+      "len": "medium",
+      "pages": 275,
+      "source": "https://mlib.kofic.or.kr/library/10140/contents/6995316",
+      "isbn": "9788956609454",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "파도가 바다의 일이라면",
+      "a": "김연수",
+      "status": "matched",
+      "len": "medium",
+      "pages": 326,
+      "source": "https://www.mcst.go.kr/site/s_culture/book/bookView.jsp?pDetailSeq=352",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "밤에 찾아오는 구원자",
+      "a": "천선란",
+      "status": "matched",
+      "len": "medium",
+      "pages": 304,
+      "source": "https://bnk.kpipa.or.kr/home/v3/addition/adiPromoMetaDataView/seq_20220731211709479114",
+      "isbn": "9791191193138",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "알려지지 않은 예술가의 눈물과 자이툰 파스타",
+      "a": "박상영",
+      "status": "matched",
+      "len": "medium",
+      "pages": 352,
+      "source": "https://en.munhak.com/img/RightsGuide_2019_2020.pdf#page=23",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "러브 레플리카",
+      "a": "윤이형",
+      "status": "matched",
+      "len": "medium",
+      "pages": 360,
+      "source": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=74920336",
+      "isbn": "9788954639255",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "펭귄뉴스",
+      "a": "김중혁",
+      "status": "matched",
+      "len": "medium",
+      "pages": 377,
+      "source": "https://www.daejeon.go.kr/hanbatlibrary/searchDetail.do?ctrl=000000373019&lang=kor&loca=H0000001&marcType=m&siteCodeGubun=home&sysDiv=TOT",
+      "isbn": "8932016755",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "악녀서",
+      "a": "천쉐",
+      "status": "matched",
+      "len": "medium",
+      "pages": 248,
+      "source": "https://www.hanamlib.go.kr/kolaseek/search/plusSearchDetailView.do?bookKey=229165867&publishFormCode=BO&recKey=229165865&searchPeriodDays=90&searchType=NEW",
+      "isbn": "9791169093972",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "앵무새 죽이기",
+      "a": "하퍼 리",
+      "status": "matched",
+      "len": "long",
+      "pages": 539,
+      "source": "https://www.gdlibrary.or.kr/ss/menu/591/book/search/info?doc_type=BO&isbn=9788932917207",
+      "isbn": "9788932917207",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "아내를 모자로 착각한 남자",
+      "a": "올리버 색스",
+      "status": "deferred",
+      "reason": "444쪽과 344쪽 판본의 구간이 다름",
+      "sources": [
+        "https://www.yes24.com/product/goods/1952058",
+        "https://www.yes24.com/product/goods/2355"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "천 마리 학",
+      "a": "가와바타 야스나리",
+      "status": "deferred",
+      "reason": "합본만 확인",
+      "sources": [
+        "https://m.yes24.com/goods/detail/4481546",
+        "https://m.yes24.com/goods/detail/254410"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "좁은 문",
+      "a": "앙드레 지드",
+      "status": "deferred",
+      "reason": "319쪽과 199쪽 판본의 구간이 다름",
+      "sources": [
+        "https://www.yes24.com/product/goods/1373694",
+        "https://www.yes24.com/product/Goods/1404488"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "페르세폴리스",
+      "a": "마르잔 사트라피",
+      "status": "deferred",
+      "reason": "분권 총쪽수 미확인",
+      "sources": [
+        "https://www.yes24.com/Product/goods/6804350?scode=029",
+        "https://m.yes24.com/goods/detail/1792823"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "디어 라이프",
+      "a": "앨리스 먼로",
+      "status": "deferred",
+      "reason": "외국어판만 확인",
+      "sources": [
+        "https://www.yes24.com/product/goods/11299533",
+        "https://www.yes24.com/product/goods/8264837"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "런어웨이",
+      "a": "앨리스 먼로",
+      "status": "deferred",
+      "reason": "컬렉션과 외국어판 제외 필요",
+      "sources": [
+        "https://www.yes24.com/product/goods/1706741",
+        "https://www.yes24.com/product/goods/90265161"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "예감은 틀리지 않는다",
+      "a": "줄리언 반스",
+      "status": "deferred",
+      "reason": "큰글자판 제외 필요",
+      "sources": [
+        "https://m.yes24.com/Goods/Detail/76897344",
+        "https://www.yes24.com/Product/Goods/13494246"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "체실 비치에서",
+      "a": "이언 매큐언",
+      "status": "deferred",
+      "reason": "한국어판 미확인",
+      "sources": [
+        "https://www.yes24.com/product/goods/3937290",
+        "https://www.yes24.com/Product/Goods/2732791"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "R.U.R.",
+      "a": "카렐 차페크",
+      "status": "deferred",
+      "reason": "204쪽 판본 확인. 수록 범위와 단독 희곡 기준 대조 필요",
+      "sources": [
+        "https://m.yes24.com/goods/detail/270192"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "아웃 오브 아프리카",
+      "a": "카렌 블릭센",
+      "status": "deferred",
+      "reason": "외국어판 및 중고판 검색. 한국어 일반판 확인 필요",
+      "sources": [
+        "https://www.yes24.com/product/goods/153549349"
+      ],
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "t": "전락",
+      "a": "알베르 카뮈",
+      "status": "deferred",
+      "reason": "검색 결과 동명 오인 가능. 작가와 한국어판 ISBN으로 재탐색 필요",
+      "sources": [],
+      "checkedOn": "2026-12-21"
+    }
+  ]
+}
