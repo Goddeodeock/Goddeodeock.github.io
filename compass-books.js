@@ -334,7 +334,7 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "편의점에서 일하는 여성을 통해 정상성의 기준을 묻는다. 편의점의 규칙을 편안하게 여기는 게이코의 시선이 사회가 요구하는 평범함을 낯설게 만든다.",
     "originalYear": 2016,
     "features": {
@@ -2542,7 +2542,7 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "신경학적 사례를 통해 인간의 지각과 정체성을 탐구한다. 다양한 신경학적 사례를 통해 지각과 기억이 인간의 정체성을 어떻게 구성하는지 살핀다.",
     "features": {
       "topic": {
@@ -3313,7 +3313,7 @@ const compassCatalog=[
       "사색적인",
       "아름다운"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "그늘과 빛을 통해 일본의 전통 미학을 탐구한다. 전통 건축과 식기, 조명에 대한 관찰을 통해 어둠과 그림자의 미적 가치를 논하는 에세이다.",
     "features": {
       "topic": {
@@ -3782,7 +3782,7 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "가족의 임신을 관찰하는 시선에 불안이 스며든다. 언니의 임신을 관찰하는 동생의 일기가 가족의 친밀함 속에 숨은 불편한 감각을 드러낸다.",
     "features": {
       "topic": {
@@ -4407,7 +4407,7 @@ const compassCatalog=[
       "아름다운",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "서로 다른 시점에서 지나간 사랑과 약속을 돌아본다. 서로 다른 작가가 남녀 주인공의 시점을 나누어 쓰며 헤어진 연인의 기억을 비춘다.",
     "features": {
       "topic": {
@@ -5764,7 +5764,7 @@ const compassCatalog=[
       "묵직한",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "산업화 속 도시 빈민의 삶을 연작으로 그린다. 철거 위기에 놓인 가족의 이야기와 여러 인물의 시점이 산업화 시대의 불평등을 드러낸다.",
     "features": {
       "topic": {
@@ -6245,7 +6245,7 @@ const compassCatalog=[
       "아름다운",
       "쓸쓸한"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "식민지 인도차이나에서 프랑스인 소녀와 부유한 중국인 남성이 관계를 맺는다. 시간 순서를 넘나드는 파편적 기억은 욕망과 빈곤, 인종과 계급의 경계를 드러낸다.",
     "features": {
       "topic": {
@@ -6353,7 +6353,7 @@ const compassCatalog=[
       "쓸쓸한",
       "아름다운"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "열일곱 살 세실은 아버지와 여름휴가를 보내던 중 그의 새로운 연인이 자신들의 자유로운 생활을 바꿀까 불안해한다. 경쾌하면서도 냉정한 일인칭 서술로 질투와 책임의 문제를 그린다.",
     "features": {
       "topic": {
@@ -6734,7 +6734,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "제롬과 알리사는 서로 사랑하지만 알리사는 종교적 완전성을 추구하며 세속적 행복을 경계한다. 회고와 편지 등을 통해 사랑과 신앙, 자기희생의 긴장을 섬세하게 그린다.",
     "features": {
       "topic": {
@@ -8082,7 +8082,7 @@ const compassCatalog=[
       "묵직한",
       "아름다운"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "1860년대 이탈리아 통일 운동이 시칠리아에 밀려오자 살리나 가문의 파브리치오 공작은 귀족 사회의 쇠퇴를 예감한다. 새로운 질서에 적응하려는 조카 탄크레디와 대조되는 공작의 시선을 통해 역사적 변화와 사라져 가는 삶의 양식을 그린다.",
     "features": {
       "topic": {
@@ -8858,7 +8858,7 @@ const compassCatalog=[
       "잔잔한",
       "아름다운"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "중국 산골 마을에서 나룻배를 운행하는 할아버지와 살아가는 소녀 추이추이는 두 형제의 구애를 받는다. 단오절과 밤의 노래 등 지역 풍습이 살아 있는 풍경 속에서 첫사랑과 가족에 대한 애정을 서정적으로 그린다.",
     "features": {
       "topic": {
@@ -9452,7 +9452,7 @@ const compassCatalog=[
       "아름다운",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "텍사스 목장 생활에 익숙한 열여섯 살 존 그래디 콜은 친구와 함께 말을 타고 멕시코로 떠난다. 낯선 목장에서 일하며 사랑과 위험을 마주하는 여정은 그가 동경하던 자유로운 삶과 현실의 간극을 드러낸다.",
     "features": {
       "topic": {
@@ -9560,7 +9560,7 @@ const compassCatalog=[
       "잔잔한",
       "쓸쓸한"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "수술 후 뉴욕의 병원에서 회복 중인 루시에게 오랫동안 소원했던 어머니가 찾아온다. 고향 사람들에 대한 소소한 대화 사이로 가난했던 어린 시절과 작가가 되려는 열망, 결혼생활에 얽힌 기억이 드러난다.",
     "features": {
       "topic": {
@@ -9895,7 +9895,7 @@ const compassCatalog=[
       "잔잔한",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "캐나다의 작은 마을과 도시를 배경으로 우연한 만남이나 망설임이 삶의 방향을 바꾸는 순간들을 그린 열네 편의 단편집이다. 마지막 네 편에서는 작가 자신의 어린 시절에 가까운 기억을 다루며 가족과 고향을 바라보는 시선이 더욱 짙어진다.",
     "features": {
       "topic": {
@@ -9947,7 +9947,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "표제작의 카를라는 남편과 함께 꾸려 온 생활에서 벗어나고 싶지만 실제로 떠나는 일은 쉽지 않다. 줄리엣이라는 여성의 삶을 따라가는 연작을 비롯한 여러 단편은 사랑과 자유를 둘러싼 선택이 오랜 세월에 걸쳐 남기는 흔적을 살핀다.",
     "features": {
       "topic": {
@@ -10057,7 +10057,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "은퇴한 토니 웹스터는 학창 시절 친구 에이드리언과 첫 연애를 오래전 일로 여기며 살아간다. 뜻밖의 유산을 알리는 편지를 받은 뒤 과거를 다시 추적하면서 자신이 믿어 온 기억과 실제로 있었던 일 사이의 간극을 마주한다.",
     "features": {
       "topic": {
@@ -10824,7 +10824,7 @@ const compassCatalog=[
       "사색적인",
       "묵직한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "더블린에서 자란 스티븐 디덜러스는 가족과 종교, 아일랜드의 전통이 요구하는 삶과 예술가로서의 열망 사이에서 갈등한다. 어린 시절부터 청년기에 이르는 의식의 변화를 따라가며 자신만의 언어와 정체성을 찾아가는 과정을 그린다.",
     "features": {
       "topic": {
@@ -10934,7 +10934,7 @@ const compassCatalog=[
       "사색적인",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "더블린에서 시 낭송 공연을 하는 대학생 프랜시스와 옛 연인 보비는 기자 멀리사와 배우인 그의 남편 닉을 만난다. 프랜시스가 닉과 가까워지면서 네 사람의 관계가 복잡해지고, 감정을 드러내기 꺼리던 프랜시스는 자신의 취약함을 마주한다.",
     "features": {
       "topic": {
@@ -11254,7 +11254,7 @@ const compassCatalog=[
       "쓸쓸한",
       "기묘한"
     ],
-    "len": "medium",
+    "len": "long",
     "desc": "노르웨이 풍경화가 라르스 헤르테르비그는 유학 시절 자신의 그림에 대한 의심과 이루어지지 않는 사랑으로 괴로워한다. 되풀이되는 생각과 불안에 밀착한 서술을 통해 예술적 열망과 흔들리는 내면을 보여준다.",
     "features": {
       "topic": {
@@ -12902,7 +12902,7 @@ const compassCatalog=[
       "가벼운",
       "기묘한"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "장르소설가 재화는 헤어진 연인 용기를 자신이 쓰는 아홉 편의 이야기에서 죽게 한다. 소설 속 죽음의 흔적이 실제 용기의 피부에 새겨지는 기묘한 설정을 통해 이별과 창작의 관계를 풀어낸다.",
     "features": {
       "topic": {
@@ -13277,7 +13277,7 @@ const compassCatalog=[
       "따뜻한",
       "유쾌한"
     ],
-    "len": "short",
+    "len": "medium",
     "desc": "가족의 사정으로 순례 주택에 들어온 소녀가 이웃들과 살아가는 법을 배운다. 자립과 어른다움에 관한 질문을 유쾌하게 던진다.",
     "features": {
       "topic": {
@@ -14784,7 +14784,7 @@ const compassCatalog=[
       "잔잔한",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -15303,7 +15303,7 @@ const compassCatalog=[
       "쓸쓸한",
       "묵직한"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -15503,7 +15503,7 @@ const compassCatalog=[
       "사색적인",
       "기묘한"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -15610,7 +15610,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -15715,7 +15715,7 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -15821,7 +15821,7 @@ const compassCatalog=[
       "긴장감 있는",
       "묵직한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -15928,7 +15928,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -16241,7 +16241,7 @@ const compassCatalog=[
       "아름다운",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -16349,7 +16349,7 @@ const compassCatalog=[
       "잔잔한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -16403,7 +16403,7 @@ const compassCatalog=[
       "묵직한",
       "기묘한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -16563,7 +16563,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -17129,7 +17129,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -17228,7 +17228,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -18073,7 +18073,7 @@ const compassCatalog=[
       "잔잔한",
       "묵직한"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -18677,7 +18677,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -18731,7 +18731,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -19222,7 +19222,7 @@ const compassCatalog=[
       "유쾌한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -19530,7 +19530,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -19934,7 +19934,7 @@ const compassCatalog=[
       "쓸쓸한",
       "기묘한"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -20323,7 +20323,7 @@ const compassCatalog=[
       "유쾌한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -20708,7 +20708,7 @@ const compassCatalog=[
       "긴장감 있는",
       "기묘한"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -20821,7 +20821,7 @@ const compassCatalog=[
       "기묘한",
       "긴장감 있는"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -20876,7 +20876,7 @@ const compassCatalog=[
       "기묘한",
       "아름다운"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -21053,7 +21053,7 @@ const compassCatalog=[
       "묵직한",
       "기묘한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -21110,7 +21110,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -21165,7 +21165,7 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -21333,7 +21333,7 @@ const compassCatalog=[
       "사색적인",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -21677,7 +21677,7 @@ const compassCatalog=[
       "기묘한",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "short",
     "features": {
       "topic": {
         "core": [
@@ -21790,7 +21790,7 @@ const compassCatalog=[
       "쓸쓸한",
       "묵직한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -21902,7 +21902,7 @@ const compassCatalog=[
       "묵직한",
       "기묘한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -21958,7 +21958,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -22071,7 +22071,7 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -22646,7 +22646,7 @@ const compassCatalog=[
       "쓸쓸한",
       "묵직한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -22814,7 +22814,7 @@ const compassCatalog=[
       "묵직한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -22870,7 +22870,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -22927,7 +22927,7 @@ const compassCatalog=[
       "아름다운",
       "쓸쓸한"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -23271,7 +23271,7 @@ const compassCatalog=[
       "유쾌한",
       "기묘한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -23438,7 +23438,7 @@ const compassCatalog=[
       "기묘한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -23495,7 +23495,7 @@ const compassCatalog=[
       "묵직한",
       "쓸쓸한"
     ],
-    "len": "short",
+    "len": "medium",
     "features": {
       "topic": {
         "core": [
@@ -24812,7 +24812,7 @@ const compassCatalog=[
       "쓸쓸한",
       "사색적인"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -24869,7 +24869,7 @@ const compassCatalog=[
       "묵직한",
       "쓸쓸한"
     ],
-    "len": "medium",
+    "len": "long",
     "features": {
       "topic": {
         "core": [
@@ -25342,7 +25342,7 @@ const compassCatalog=[
       "사색적인",
       "잔잔한"
     ],
-    "len": "medium",
+    "len": "long",
     "originalYear": 1854,
     "genres": [
       "에세이·산문",
@@ -25401,7 +25401,7 @@ const compassCatalog=[
     "moods": [
       "유쾌한"
     ],
-    "len": "medium",
+    "len": "long",
     "originalYear": 2009,
     "genres": [
       "에세이·산문",
@@ -26122,7 +26122,7 @@ const compassCatalog=[
       "철학",
       "여운"
     ],
-    "len": "medium",
+    "len": "short",
     "moods": [],
     "genres": [
       "에세이·산문"
@@ -26179,7 +26179,7 @@ const compassCatalog=[
       "유머",
       "인물"
     ],
-    "len": "medium",
+    "len": "short",
     "moods": [],
     "genres": [
       "에세이·산문"
