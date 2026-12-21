@@ -3144,6 +3144,7 @@ const compassCatalog=[
   },
   {
     "t": "라쇼몽",
+    "originalYear": 1917,
     "a": "아쿠타가와 류노스케",
     "c": "일본",
     "tags": [
@@ -4387,6 +4388,7 @@ const compassCatalog=[
   },
   {
     "t": "냉정과 열정 사이",
+    "originalYear": 1999,
     "a": "에쿠니 가오리·츠지 히토나리",
     "c": "일본",
     "tags": [
@@ -4692,6 +4694,7 @@ const compassCatalog=[
   },
   {
     "t": "아름다운 흉기",
+    "originalYear": 1992,
     "a": "히가시노 게이고",
     "c": "일본",
     "tags": [
@@ -4840,6 +4843,7 @@ const compassCatalog=[
   },
   {
     "t": "지구 끝의 온실",
+    "originalYear": 2021,
     "a": "김초엽",
     "c": "한국",
     "tags": [
@@ -4940,6 +4944,7 @@ const compassCatalog=[
   },
   {
     "t": "아가미",
+    "originalYear": 2011,
     "a": "구병모",
     "c": "한국",
     "tags": [
@@ -4991,6 +4996,7 @@ const compassCatalog=[
   },
   {
     "t": "파과",
+    "originalYear": 2013,
     "a": "구병모",
     "c": "한국",
     "tags": [
@@ -5042,6 +5048,7 @@ const compassCatalog=[
   },
   {
     "t": "두근두근 내 인생",
+    "originalYear": 2011,
     "a": "김애란",
     "c": "한국",
     "tags": [
@@ -5092,6 +5099,7 @@ const compassCatalog=[
   },
   {
     "t": "바깥은 여름",
+    "originalYear": 2017,
     "a": "김애란",
     "c": "한국",
     "tags": [
@@ -5142,6 +5150,7 @@ const compassCatalog=[
   },
   {
     "t": "비행운",
+    "originalYear": 2012,
     "a": "김애란",
     "c": "한국",
     "tags": [
@@ -5192,6 +5201,7 @@ const compassCatalog=[
   },
   {
     "t": "내게 무해한 사람",
+    "originalYear": 2018,
     "a": "최은영",
     "c": "한국",
     "tags": [
@@ -5245,6 +5255,7 @@ const compassCatalog=[
   },
   {
     "t": "아주 희미한 빛으로도",
+    "originalYear": 2023,
     "a": "최은영",
     "c": "한국",
     "tags": [
@@ -5297,6 +5308,7 @@ const compassCatalog=[
   },
   {
     "t": "시선으로부터,",
+    "originalYear": 2020,
     "a": "정세랑",
     "c": "한국",
     "tags": [
@@ -5352,6 +5364,7 @@ const compassCatalog=[
   },
   {
     "t": "피프티 피플",
+    "originalYear": 2016,
     "a": "정세랑",
     "c": "한국",
     "tags": [
@@ -5406,6 +5419,7 @@ const compassCatalog=[
   },
   {
     "t": "재인, 재욱, 재훈",
+    "originalYear": 2014,
     "a": "정세랑",
     "c": "한국",
     "tags": [
@@ -5459,6 +5473,7 @@ const compassCatalog=[
   },
   {
     "t": "모순",
+    "originalYear": 1998,
     "a": "양귀자",
     "c": "한국",
     "tags": [
