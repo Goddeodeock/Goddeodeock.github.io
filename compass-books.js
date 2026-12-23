@@ -2135,7 +2135,8 @@ const compassCatalog=[
       "style": {
         "core": [],
         "secondary": [
-          "철학적 질문을 던지는 서술"
+          "철학적 질문을 던지는 서술",
+          "풍경과 공간이 생생하게 그려지는 글"
         ]
       },
       "experience": {
@@ -2406,10 +2407,10 @@ const compassCatalog=[
         "secondary": []
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "풍경과 공간이 생생하게 그려지는 글"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -2455,7 +2456,8 @@ const compassCatalog=[
       "style": {
         "core": [],
         "secondary": [
-          "철학적 질문을 던지는 서술"
+          "철학적 질문을 던지는 서술",
+          "비유와 상징이 풍부한 문장"
         ]
       },
       "experience": {
@@ -2555,7 +2557,8 @@ const compassCatalog=[
       "style": {
         "core": [],
         "secondary": [
-          "철학적 질문을 던지는 서술"
+          "철학적 질문을 던지는 서술",
+          "인물의 내면을 세밀하게 묘사하는 글"
         ]
       },
       "experience": {
@@ -4726,7 +4729,9 @@ const compassCatalog=[
       },
       "style": {
         "core": [],
-        "secondary": []
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
       },
       "experience": {
         "core": [
@@ -4825,7 +4830,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "철학적 질문을 던지는 서술"
+        ],
         "secondary": [
           "비유와 상징이 풍부한 문장"
         ]
@@ -4875,10 +4882,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "풍경과 공간이 생생하게 그려지는 글"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -16733,7 +16740,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
         "secondary": [
           "풍경과 공간이 생생하게 그려지는 글"
         ]
@@ -16943,10 +16952,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "철학적 질문을 던지는 서술"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -17008,6 +17017,12 @@ const compassCatalog=[
           "성장소설"
         ],
         "secondary": []
+      },
+      "style": {
+        "core": [],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
       }
     },
     "classificationStatus": "provisional"
@@ -17058,6 +17073,12 @@ const compassCatalog=[
           "추리·미스터리",
           "로맨스"
         ]
+      },
+      "style": {
+        "core": [],
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
       }
     },
     "classificationStatus": "provisional"
@@ -17089,10 +17110,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "풍경과 공간이 생생하게 그려지는 글"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -17240,8 +17261,12 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": []
+        "core": [
+          "간결하고 군더더기 없는 문장"
+        ],
+        "secondary": [
+          "독특하고 실험적인 서술 구조"
+        ]
       },
       "experience": {
         "core": [
@@ -17288,10 +17313,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "인물의 내면을 세밀하게 묘사하는 글"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -17340,10 +17365,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "풍경과 공간이 생생하게 그려지는 글"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -17393,7 +17418,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "간결하고 군더더기 없는 문장"
+        ],
         "secondary": []
       },
       "experience": {
@@ -17443,7 +17470,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "비유와 상징이 풍부한 문장"
+        ],
         "secondary": []
       },
       "experience": {
@@ -17542,7 +17571,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "비유와 상징이 풍부한 문장"
+        ],
         "secondary": []
       },
       "experience": {
@@ -17592,7 +17623,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "비유와 상징이 풍부한 문장"
+        ],
         "secondary": []
       },
       "experience": {
@@ -17692,8 +17725,12 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": []
+        "core": [
+          "간결하고 군더더기 없는 문장"
+        ],
+        "secondary": [
+          "재치와 풍자가 담긴 서술"
+        ]
       },
       "experience": {
         "core": [
@@ -17792,7 +17829,9 @@ const compassCatalog=[
       },
       "style": {
         "core": [],
-        "secondary": []
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
       },
       "experience": {
         "core": [
@@ -17837,7 +17876,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
         "secondary": []
       },
       "experience": {
@@ -17987,8 +18028,12 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": []
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "독특하고 실험적인 서술 구조"
+        ]
       },
       "experience": {
         "core": [
@@ -18037,7 +18082,9 @@ const compassCatalog=[
       },
       "style": {
         "core": [],
-        "secondary": []
+        "secondary": [
+          "비유와 상징이 풍부한 문장"
+        ]
       },
       "experience": {
         "core": [
@@ -18238,7 +18285,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "대화하듯 자연스럽고 편안한 문장"
+        ],
         "secondary": []
       },
       "experience": {
@@ -18287,10 +18336,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "철학적 질문을 던지는 서술"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -18338,7 +18387,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
         "secondary": []
       },
       "experience": {
@@ -18386,8 +18437,12 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": []
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "독특하고 실험적인 서술 구조"
+        ]
       },
       "experience": {
         "core": [
@@ -18434,7 +18489,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "재치와 풍자가 담긴 서술"
+        ],
         "secondary": [
           "풍경과 공간이 생생하게 그려지는 글"
         ]
@@ -18486,10 +18543,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "재치와 풍자가 담긴 서술"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -18639,8 +18696,12 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": []
+        "core": [
+          "간결하고 군더더기 없는 문장"
+        ],
+        "secondary": [
+          "독특하고 실험적인 서술 구조"
+        ]
       },
       "experience": {
         "core": [
@@ -18852,7 +18913,9 @@ const compassCatalog=[
       },
       "style": {
         "core": [],
-        "secondary": []
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
       },
       "experience": {
         "core": [
@@ -18945,10 +19008,10 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "재치와 풍자가 담긴 서술"
-        ]
+        ],
+        "secondary": []
       },
       "experience": {
         "core": [
@@ -19043,7 +19106,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ],
         "secondary": []
       },
       "experience": {
@@ -19090,7 +19155,9 @@ const compassCatalog=[
       },
       "style": {
         "core": [],
-        "secondary": []
+        "secondary": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ]
       },
       "experience": {
         "core": [
@@ -19388,9 +19455,11 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
-        "secondary": [
+        "core": [
           "인물의 내면을 세밀하게 묘사하는 글"
+        ],
+        "secondary": [
+          "비유와 상징이 풍부한 문장"
         ]
       },
       "experience": {
@@ -19492,7 +19561,9 @@ const compassCatalog=[
         ]
       },
       "style": {
-        "core": [],
+        "core": [
+          "풍경과 공간이 생생하게 그려지는 글"
+        ],
         "secondary": []
       },
       "experience": {
@@ -19543,7 +19614,9 @@ const compassCatalog=[
       },
       "style": {
         "core": [],
-        "secondary": []
+        "secondary": [
+          "인물의 내면을 세밀하게 묘사하는 글"
+        ]
       },
       "experience": {
         "core": [
