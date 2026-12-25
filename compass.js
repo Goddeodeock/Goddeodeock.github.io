@@ -3,6 +3,7 @@ const books=[{t:'키친',a:'요시모토 바나나',c:'일본',color:'#65765d',d
 
 // 완독 후 ISBN별로 등록: 'ISBN': { rating: 3.5, review: '한줄평' }
 const ownerNotes = {
+ '9788955864830': { rating: 4, review: '너무 재미있게 읽었다. 유려한 문장과 비유가 인상적이었고, 꿈에 너덜너덜한 체스 교본이 나왔다.' },
  '9788937460937': { rating: 3, review: '읽는 내내 꿈속에 있는 듯한 분위기. 난해한 구성은 어지럽지만 읽다 보면 자연스럽게 흐름에 몸을 맡기게 됨.' }
 };
 function marginalia({isbn}){
